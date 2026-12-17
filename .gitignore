@@ -1,0 +1,6 @@
+data/
+cache/
+figures/
+!docs/figures/
+results/
+.ipynb_checkpoints/
